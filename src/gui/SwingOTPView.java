@@ -68,11 +68,11 @@ public class SwingOTPView extends JFrame implements IOTPConstants, ActionListene
     public void createLabels()
     {
     	this.title = new JLabel(" One Time Password Generator");
+    	this.desc  = new JLabel("             Sync in " + this.timeCounter + " sec");
     	if (this.timeCounter <= 5)
     		this.desc.setForeground(Color.red);
     	else if (this.timeCounter == 30)
     		this.desc.setForeground(Color.black);
-    	this.desc  = new JLabel("             Sync in " + this.timeCounter + " sec");
     	
     	this.blank1 = new JLabel();
     	this.blank2 = new JLabel();
